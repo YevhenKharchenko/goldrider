@@ -1,22 +1,26 @@
 .header {
-  background: #ffefe2;
+  background: #0e0f12;
   position: fixed;
-  padding: 6px 0;
   width: 100%;
   top: 0;
   z-index: 10;
 
   @include media(desktop) {
-    padding: 16px 0;
   }
 }
 
 .header-bg-wrapper {
-  @include media(desktop) {
-  }
-}
+  padding: 6px 0;
+  background-image: url(../img/hero/hero-bg-mob.jpg);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: auto;
 
-.header-bg-wrapper-context {
+  @include media(desktop) {
+    padding: 16px 0;
+    max-width: 1440px;
+    background-image: url(../img/hero/hero-bg-desk.jpg);
+  }
 }
 
 .header-container {
@@ -53,9 +57,12 @@
   display: none;
 
   @include media(desktop) {
+    border: 2px solid #c93a3a;
+    border-radius: 20px;
+    padding: 16px 17px;
     display: flex;
     align-items: center;
-    gap: 91px;
+    gap: 88px;
   }
 }
 
@@ -64,16 +71,17 @@
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  color: #0b6286;
+  color: #e6e7ea;
   display: flex;
   justify-content: center;
   align-items: center;
-  transition: color 0.3s ease-in-out, background 0.3s ease-in-out;
+  transition: color 0.3s ease-in-out;
 
   &:hover,
   &:focus,
   &:active,
   &.active {
+    color: #ff3838;
   }
 }
 

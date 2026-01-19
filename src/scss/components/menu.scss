@@ -1,5 +1,5 @@
 .context-menu {
-  background: #ffefe2;
+  background: #0e0f12;
   display: none;
   justify-content: center;
   align-items: center;
@@ -19,20 +19,13 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 40px;
-}
-
-.context-logo-link {
-  display: flex;
-  justify-content: center;
-  align-items: center;
 }
 
 .context-nav-list {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 36px;
+  align-items: start;
+  gap: 34px;
 }
 
 .context-list-item {
@@ -46,11 +39,11 @@
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  text-align: center;
-  color: #0b6286;
-  transition: color 0.3s ease-in-out, background 0.3s ease-in-out;
+  color: #e6e7ea;
+  transition: color 0.3s ease-in-out;
 
   &:active {
+    color: #ff3838;
   }
 }
 
